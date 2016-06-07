@@ -1,5 +1,3 @@
-#References
-
 Follow some references regarding to this study project
 
 ##JavaScript Object Literal
